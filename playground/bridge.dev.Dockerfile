@@ -1,5 +1,5 @@
 # Build the bridge from source (the production Dockerfile is copy-only for GoReleaser).
-FROM golang:1.26 AS build
+FROM golang:1.27 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
